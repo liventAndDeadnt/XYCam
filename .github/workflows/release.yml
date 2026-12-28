@@ -33,7 +33,9 @@ jobs:
           echo "XYCAM_KEYSTORE_PATH=$PWD/release.keystore" >> $GITHUB_ENV
 
       - name: Run Unit Tests
-        run: ./gradlew testDebugUnitTest
+        run: |
+          chmod +x gradlew
+          ./gradlew testDebugUnitTest
 
       - name: Build Release APK
         env:
