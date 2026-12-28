@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">XYCam</string>
+    <string name="settings_title">Settings</string>
+    <string name="mode_photo">Photo</string>
+    <string name="mode_video">Video</string>
+    <string name="output_both">Both</string>
+    <string name="output_landscape">Landscape</string>
+    <string name="output_portrait">Portrait</string>
+    <string name="cd_flash">Flash or torch</string>
+    <string name="cd_timer">Countdown timer</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_gallery">Open last capture</string>
+    <string name="cd_shutter">Capture photo or record video</string>
+    <string name="cd_flip">Switch camera</string>
+    <string name="cd_pause_resume">Pause or resume recording</string>
+    <string name="cd_back">Back</string>
+    <string name="permission_camera_title">Camera access needed</string>
+    <string name="permission_camera_body">Allow camera access so XYCam can capture landscape and portrait photos and videos.</string>
+    <string name="permission_camera_action">Grant camera permission</string>
+    <string name="privacy_note">No location permission requested. GPS EXIF tags are never recorded.</string>
+</resources>
